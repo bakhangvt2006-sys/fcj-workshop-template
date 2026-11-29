@@ -11,7 +11,7 @@ Use a lab account you are authorized to manage and select **US East (N. Virginia
 - Install Git, Python 3.12 x64, Node.js 22 LTS, AWS CLI v2 and AWS SAM CLI. Docker is needed only for Linux container builds. The deploying identity needs stack management, S3 packaging and resource deployment permissions, including permission to pass the appropriate service roles. The billing operator needs access to Bills, Cost Explorer and Budgets.
 - Prepare DNS access to a receiving domain or subdomain. Use three email addresses controlled by your group for reporter, admin and auditor, plus a second reporter account for user-isolation tests.
 - Configure the AWS profile `phishguard` using the account's sign-in mechanism. This profile selects the AWS deployment identity. The `demo-*` accounts sign in to the application through Cognito.
-- Extract [PhishGuard-Lab.zip](/downloads/PhishGuard-Lab.zip). The `lab/` directory contains the application, and `tools/` contains the configuration inventory tool. The PowerShell commands below share one terminal session in `lab/`.
+- Extract [PhishGuard-Lab.zip](../../downloads/PhishGuard-Lab.zip). The `lab/` directory contains the application, and `tools/` contains the configuration inventory tool. The PowerShell commands below share one terminal session in `lab/`.
 
 ```powershell
 Set-Location .\lab
