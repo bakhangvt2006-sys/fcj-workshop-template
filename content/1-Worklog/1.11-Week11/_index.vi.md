@@ -16,11 +16,11 @@ pre: " <b>1.11. </b>  "
 
 |Thứ|Công việc|Ngày bắt đầu|Ngày hoàn thành|Nguồn tài liệu|
 |-|-|-|-|-|
-|2|- Ôn tập **ELB** và **Auto Scaling** <br>&emsp; + ALB, NLB, Listener, Target group, Health check <br>&emsp; + Launch template, Auto Scaling group, Scaling policy <br> - Làm lại bài thực hành ALB kết hợp Auto Scaling group|23/11/2026|23/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|3|- Ôn tập **KMS** và **Secrets Manager** <br>&emsp; + KMS key và mã hóa dữ liệu trên S3 <br>&emsp; + Lưu và lấy secret <br> - Làm lại bài thực hành mã hóa S3 bucket và tạo secret|24/11/2026|24/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|4|- Ôn tập **Amazon Bedrock** và **Amazon SES** <br>&emsp; + Bedrock: foundation model, quyền IAM, cách tính phí <br>&emsp; + SES: xác minh danh tính, sandbox, gửi email <br> - Làm lại bài thực hành thử model và gửi email|25/11/2026|25/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|5|- Ôn tập **AWS WAF** <br>&emsp; + Web ACL, Managed rule, Rate-based rule <br> - So sánh vai trò các dịch vụ bảo mật (IAM, KMS, Secrets Manager, WAF) <br> - Tổng hợp ghi chú tóm tắt kiến thức tuần 9 và tuần 10|26/11/2026|26/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|6|- **Thực hành tổng hợp (đơn giản):** <br>&emsp; + Tạo ALB đặt trước các EC2 của Auto Scaling group <br>&emsp; + Gắn WAF vào ALB <br>&emsp; + Tạo một secret trong Secrets Manager <br>&emsp; + Vẽ sơ đồ kiến trúc <br>&emsp; + Dọn dẹp tài nguyên để tránh phát sinh chi phí|27/11/2026|27/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
+|2|- Ôn tập **ELB** và **Auto Scaling** <br>&emsp; + ALB, NLB, Listener, Target group, Health check <br>&emsp; + Launch template, Auto Scaling group, Scaling policy <br> - Làm lại bài thực hành ALB kết hợp Auto Scaling group|23/11/2026|23/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|3|- Ôn tập **KMS** và **Secrets Manager** <br>&emsp; + KMS key và mã hóa dữ liệu trên S3 <br>&emsp; + Lưu và lấy secret <br> - Làm lại bài thực hành mã hóa S3 bucket và tạo secret|24/11/2026|24/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|4|- Ôn tập **Amazon Bedrock** và **Amazon SES** <br>&emsp; + Bedrock: foundation model, quyền IAM, cách tính phí <br>&emsp; + SES: xác minh danh tính, sandbox, gửi email <br> - Làm lại bài thực hành thử model và gửi email|25/11/2026|25/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|5|- Ôn tập **AWS WAF** <br>&emsp; + Web ACL, Managed rule, Rate-based rule <br> - So sánh vai trò các dịch vụ bảo mật (IAM, KMS, Secrets Manager, WAF) <br> - Tổng hợp ghi chú tóm tắt kiến thức tuần 9 và tuần 10|26/11/2026|26/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|6|- **Thực hành tổng hợp (đơn giản):** <br>&emsp; + Tạo ALB đặt trước các EC2 của Auto Scaling group <br>&emsp; + Gắn WAF vào ALB <br>&emsp; + Tạo một secret trong Secrets Manager <br>&emsp; + Vẽ sơ đồ kiến trúc <br>&emsp; + Dọn dẹp tài nguyên để tránh phát sinh chi phí|27/11/2026|27/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
 
 
 ### Kết quả đạt được tuần 11:

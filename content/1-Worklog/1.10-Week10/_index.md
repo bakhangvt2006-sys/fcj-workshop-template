@@ -15,11 +15,11 @@ pre: " <b>1.10. </b>  "
 
 |Day|Task|Start Date|Completion Date|Reference Material|
 |-|-|-|-|-|
-|2|- Learn about **Amazon Bedrock** <br>&emsp; + What a foundation model is <br>&emsp; + Models available on Bedrock <br>&emsp; + How to invoke a model and the required IAM permissions <br>&emsp; + Pricing|16/11/2026|16/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|3|- Learn about **Amazon SES** <br>&emsp; + Verifying identities (email, domain) <br>&emsp; + Sandbox mode <br>&emsp; + How to send emails <br>&emsp; + Bounces and complaints|17/11/2026|17/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|4|- Learn about **AWS WAF** <br>&emsp; + Web ACL and Rules <br>&emsp; + Managed rule groups <br>&emsp; + Rate-based rules <br>&emsp; + Associating WAF with CloudFront or an ALB|18/11/2026|18/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|5|- **Bedrock and SES hands-on (simple):** <br>&emsp; + Try a Q&A conversation with a model in the Bedrock Playground <br>&emsp; + Verify an email address in SES <br>&emsp; + Send a test email from the SES Console|19/11/2026|19/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|6|- **WAF hands-on (simple):** <br>&emsp; + Create a Web ACL with a managed rule <br>&emsp; + Associate the Web ACL with a CloudFront distribution <br>&emsp; + Clean up resources to avoid unexpected costs|20/11/2026|20/11/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
+|2|- Learn about **Amazon Bedrock** <br>&emsp; + What a foundation model is <br>&emsp; + Models available on Bedrock <br>&emsp; + How to invoke a model and the required IAM permissions <br>&emsp; + Pricing|16/11/2026|16/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|3|- Learn about **Amazon SES** <br>&emsp; + Verifying identities (email, domain) <br>&emsp; + Sandbox mode <br>&emsp; + How to send emails <br>&emsp; + Bounces and complaints|17/11/2026|17/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|4|- Learn about **AWS WAF** <br>&emsp; + Web ACL and Rules <br>&emsp; + Managed rule groups <br>&emsp; + Rate-based rules <br>&emsp; + Associating WAF with CloudFront or an ALB|18/11/2026|18/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|5|- **Bedrock and SES hands-on (simple):** <br>&emsp; + Try a Q&A conversation with a model in the Bedrock Playground <br>&emsp; + Verify an email address in SES <br>&emsp; + Send a test email from the SES Console|19/11/2026|19/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|6|- **WAF hands-on (simple):** <br>&emsp; + Create a Web ACL with a managed rule <br>&emsp; + Associate the Web ACL with a CloudFront distribution <br>&emsp; + Clean up resources to avoid unexpected costs|20/11/2026|20/11/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
 
 
 ### Week 10 Achievements:

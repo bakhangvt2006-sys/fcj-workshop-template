@@ -16,11 +16,11 @@ pre: " <b>1.2. </b>  "
 
 |Thứ|Công việc|Ngày bắt đầu|Ngày hoàn thành|Nguồn tài liệu|
 |-|-|-|-|-|
-|2|- Tìm hiểu **IAM** <br>  + User, Group <br>  + Role <br>  + Policy (JSON) <br>  + Nguyên tắc least privilege <br>  + Root account và MFA|21/09/2026|21/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|3|- Tìm hiểu **Amazon S3** <br>  + Bucket và Object <br>  + Các lớp lưu trữ (Storage classes) <br>  + Versioning <br>  + Bucket policy và quyền truy cập <br> - **Thực hành:** <br>  + Tạo bucket <br>  + Upload, download và xóa object|22/09/2026|22/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|4|- Tìm hiểu **Amazon EC2** <br>  + Instance types <br>  + AMI <br>  + EBS volume <br>  + Security Group <br>  + Elastic IP <br> - **Thực hành:** <br>  + Tạo EC2 instance <br>  + Kết nối SSH <br>  + Gắn EBS volume|23/09/2026|23/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|5|- **Thực hành IAM:** <br>  + Tạo IAM user và group <br>  + Gán policy theo nguyên tắc least privilege <br>  + Bật MFA cho tài khoản <br>  + Tạo IAM role cho EC2|24/09/2026|24/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|6|- **Thực hành kết hợp IAM, S3 và EC2:** <br>  + Gắn IAM role vào EC2 instance <br>  + Từ EC2 truy cập S3 bằng AWS CLI (không dùng access key) <br>  + Kiểm tra quyền truy cập đúng và sai <br>  + Dọn dẹp tài nguyên để tránh phát sinh chi phí|25/09/2026|25/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
+|2|- Tìm hiểu **IAM** <br>  + User, Group <br>  + Role <br>  + Policy (JSON) <br>  + Nguyên tắc least privilege <br>  + Root account và MFA|21/09/2026|21/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|3|- Tìm hiểu **Amazon S3** <br>  + Bucket và Object <br>  + Các lớp lưu trữ (Storage classes) <br>  + Versioning <br>  + Bucket policy và quyền truy cập <br> - **Thực hành:** <br>  + Tạo bucket <br>  + Upload, download và xóa object|22/09/2026|22/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|4|- Tìm hiểu **Amazon EC2** <br>  + Instance types <br>  + AMI <br>  + EBS volume <br>  + Security Group <br>  + Elastic IP <br> - **Thực hành:** <br>  + Tạo EC2 instance <br>  + Kết nối SSH <br>  + Gắn EBS volume|23/09/2026|23/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|5|- **Thực hành IAM:** <br>  + Tạo IAM user và group <br>  + Gán policy theo nguyên tắc least privilege <br>  + Bật MFA cho tài khoản <br>  + Tạo IAM role cho EC2|24/09/2026|24/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|6|- **Thực hành kết hợp IAM, S3 và EC2:** <br>  + Gắn IAM role vào EC2 instance <br>  + Từ EC2 truy cập S3 bằng AWS CLI (không dùng access key) <br>  + Kiểm tra quyền truy cập đúng và sai <br>  + Dọn dẹp tài nguyên để tránh phát sinh chi phí|25/09/2026|25/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
 
 
 

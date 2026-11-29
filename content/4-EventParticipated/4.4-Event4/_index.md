@@ -1,6 +1,6 @@
 ---
 
-title: "Fireside Chat with Dr. Werner"
+title: "Event 4"
 date: 2026-02-10
 weight: 4
 chapter: false

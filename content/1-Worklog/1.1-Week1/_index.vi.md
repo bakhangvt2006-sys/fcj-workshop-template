@@ -17,10 +17,10 @@ pre: " <b>1.1. </b>  "
 |Thứ|Công việc|Ngày bắt đầu|Ngày hoàn thành|Nguồn tài liệu|
 |-|-|-|-|-|
 |2|- Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập|14/09/2026|14/09/2026|-|
-|3|- Tìm hiểu các dịch vụ khác của AWS <br>  + Security \& Identity (IAM) <br>  + Monitoring (CloudWatch) <br>  + Serverless (Lambda) <br>  + AI/ML (Bedrock) <br>  + ... <br>|15/09/2026|15/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|4|- Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console \& AWS CLI <br> - **Thực hành :** <br>  + AWS Budgets <br>  + Amazon EC2 <br>  + Amazon RDS <br>  + AWS Lambda <br>  + Amazon Bedrock|16/09/2026|16/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|5|- Tìm hiểu VPC cơ bản: <br>  + VPC \& CIDR block <br>  + Subnet (public / private) <br>  + Route table <br>  + Internet Gateway <br>  + ...|17/09/2026|17/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
-|6|- Tiếp tục tìm hiểu VPC cơ bản: <br>  + NAT Gateway <br>  + Security Group <br>  + Network ACL <br>  + Cách các thành phần VPC kết hợp với nhau|18/09/2026|18/09/2026|[https://cloudjourney.awsstudygroup.com/](https://cloudjourney.awsstudygroup.com/)|
+|3|- Tìm hiểu các dịch vụ khác của AWS <br>  + Security \& Identity (IAM) <br>  + Monitoring (CloudWatch) <br>  + Serverless (Lambda) <br>  + AI/ML (Bedrock) <br>  + ... <br>|15/09/2026|15/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|4|- Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console \& AWS CLI <br> - **Thực hành :** <br>  + AWS Budgets <br>  + Amazon EC2 <br>  + Amazon RDS <br>  + AWS Lambda <br>  + Amazon Bedrock|16/09/2026|16/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|5|- Tìm hiểu VPC cơ bản: <br>  + VPC \& CIDR block <br>  + Subnet (public / private) <br>  + Route table <br>  + Internet Gateway <br>  + ...|17/09/2026|17/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|6|- Tiếp tục tìm hiểu VPC cơ bản: <br>  + NAT Gateway <br>  + Security Group <br>  + Network ACL <br>  + Cách các thành phần VPC kết hợp với nhau|18/09/2026|18/09/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
 
 
 
