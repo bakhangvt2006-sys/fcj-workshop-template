@@ -10,7 +10,7 @@ An employee forwards a suspicious email while a colleague submits a screenshot o
 
 ![PhishGuard architecture in us-east-1](/images/phishguard/architecture-final.png)
 
-[Open the full-resolution diagram](/images/phishguard/architecture-final.png) · [draw.io](/downloads/PhishGuard-Architecture.drawio)
+[Open the full-resolution diagram](../../images/phishguard/architecture-final.png) · [draw.io](../../downloads/PhishGuard-Architecture.drawio)
 
 ### How to read the diagram
 

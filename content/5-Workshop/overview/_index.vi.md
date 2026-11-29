@@ -10,7 +10,7 @@ Một nhân viên chuyển tiếp thư nghi lừa đảo, còn đồng nghiệp 
 
 ![Kiến trúc PhishGuard tại us-east-1](/images/phishguard/architecture-final.png)
 
-[Mở sơ đồ đúng độ phân giải](/images/phishguard/architecture-final.png) · [draw.io](/downloads/PhishGuard-Architecture.drawio)
+[Mở sơ đồ đúng độ phân giải](../../../images/phishguard/architecture-final.png) · [draw.io](../../../downloads/PhishGuard-Architecture.drawio)
 
 ### Cách đọc sơ đồ
 

@@ -1,5 +1,0 @@
-{{- $src := .Destination -}}
-{{- if hasPrefix $src "/" -}}
-  {{- $src = relURL (strings.TrimPrefix "/" $src) -}}
-{{- end -}}
-<a href="{{ $src | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
