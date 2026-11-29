@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **University:** FPT University
 
-&emsp; **Major:** Information Technology
+&emsp; **Major:** Information Assurance
 
 &emsp; **Class:** FCAJ-FPT-Season 4
 
