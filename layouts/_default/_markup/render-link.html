@@ -1,0 +1,1 @@
+{{- $dest := .Destination -}} {{- if and (hasPrefix $dest "/") (not (hasPrefix $dest "//")) -}} {{- $dest = relURL (strings.TrimPrefix "/" $dest) -}} {{- end -}} {{ .Text | safeHTML }}
