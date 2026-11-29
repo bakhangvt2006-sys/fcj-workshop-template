@@ -1,5 +1,5 @@
 ---
-title: "Event5"
+title: "Event 5"
 date: 2026-11-14
 weight: 5
 chapter: false
