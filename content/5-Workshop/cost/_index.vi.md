@@ -37,11 +37,11 @@ Bảng lấy biểu WAF theo ACL/rule áp dụng cho kỳ workshop tháng 11/202
 
 Bảng sử dụng giá niêm yết cho phần lớn dịch vụ, dành riêng hai giả định về hạn mức cho CloudFront và Cognito. Credit, ưu đãi còn lại, phí truy vấn Billing và thuế phụ thuộc tài khoản. Nếu DNS dùng chung và không phân bổ phần nào cho lab, tổng cơ sở còn **8,87 USD**. Nếu thực sự dùng thêm một dashboard trả phí và một custom metric, cộng khoảng **3,30 USD/tháng** theo giá niêm yết để ra **12,67 USD**. Phí tên miền quy đổi theo **giá gia hạn thực tế mỗi năm ÷ 12**. [CloudFront PAYG](https://aws.amazon.com/cloudfront/faqs/) · [CloudWatch](https://aws.amazon.com/cloudwatch/pricing/) · [Route 53](https://aws.amazon.com/route53/pricing/)
 
-[Tải bảng tính từng đơn vị và nguồn giá (CSV)](/downloads/phishguard-cost-inputs.csv)
+[Tải bảng tính từng đơn vị và nguồn giá (CSV)](../../../downloads/phishguard-cost-inputs.csv)
 
 ## 3. Đối chiếu với AWS Pricing Calculator
 
-Bản xuất ghi **8,82 USD/tháng**. Trong đó đã có Titan Text Embeddings V2 (130.000 token đầu vào), S3 Vectors (300 truy vấn) và SNS (90 lần publish, 90 email thông báo). Ba khoản dưới đây được cộng riêng để tính đủ chi phí cho kịch bản 30 ngày. [Tải bản xuất gốc từ AWS Pricing Calculator (CSV)](/downloads/phishguard-pricing-calculator.csv)
+Bản xuất ghi **8,82 USD/tháng**. Trong đó đã có Titan Text Embeddings V2 (130.000 token đầu vào), S3 Vectors (300 truy vấn) và SNS (90 lần publish, 90 email thông báo). Ba khoản dưới đây được cộng riêng để tính đủ chi phí cho kịch bản 30 ngày. [Tải bản xuất gốc từ AWS Pricing Calculator (CSV)](../../../downloads/phishguard-pricing-calculator.csv)
 
 | Khoản | Cách tính cho 30 ngày | USD/tháng |
 |---|---|---:|
@@ -98,7 +98,7 @@ File `costs.csv` xuất theo ngày và nhóm theo **Service**, có 20 cột dị
 | Cột Bedrock ngày 23/11 | `-0` |
 | Bedrock / Bedrock Managed Knowledge Base cả kỳ | 0 USD / 0 USD |
 
-Cộng 23 giá trị ngày được đúng bằng dòng *Service total* của file. Khi báo cáo đến cent, tổng là **0,00 USD**. File nhóm theo dịch vụ, không ghi bộ lọc tag, chỉ số chi phí đã chọn, số token hay chi tiết credit. Vì vậy, workshop ghi đây là **tổng trong phạm vi báo cáo đã xuất**. Chi phí tách riêng cho PhishGuard và nguyên nhân số dư âm rất nhỏ vẫn cần đối chiếu Billing. [Tải các dòng dùng để đối chiếu (CSV trích từ báo cáo)](/downloads/phishguard-cost-observed.csv)
+Cộng 23 giá trị ngày được đúng bằng dòng *Service total* của file. Khi báo cáo đến cent, tổng là **0,00 USD**. File nhóm theo dịch vụ, không ghi bộ lọc tag, chỉ số chi phí đã chọn, số token hay chi tiết credit. Vì vậy, workshop ghi đây là **tổng trong phạm vi báo cáo đã xuất**. Chi phí tách riêng cho PhishGuard và nguyên nhân số dư âm rất nhỏ vẫn cần đối chiếu Billing. [Tải các dòng dùng để đối chiếu (CSV trích từ báo cáo)](../../../downloads/phishguard-cost-observed.csv)
 
 ### Cách đối chiếu với hóa đơn tài khoản
 
