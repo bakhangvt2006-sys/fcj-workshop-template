@@ -3,7 +3,7 @@ title: "Worklog Tuần 4"
 date: 2026-10-05
 weight: 4
 chapter: false
-pre: " <b>1.4. </b>  "
+pre: "  <b> 1.4. </b>  "
 ---
 
 ### Mục tiêu tuần 4:
@@ -16,11 +16,11 @@ pre: " <b>1.4. </b>  "
 
 |Thứ|Công việc|Ngày bắt đầu|Ngày hoàn thành|Nguồn tài liệu|
 |-|-|-|-|-|
-|2|- Tìm hiểu **Amazon CloudFront** <br>&emsp; + Distribution và Edge location <br>&emsp; + Origin (S3, Load Balancer, ...) <br>&emsp; + Cache behavior và TTL <br>&emsp; + Invalidation <br>&emsp; + Origin Access Control (OAC) và HTTPS|05/10/2026|05/10/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
-|3|- Tìm hiểu **Amazon CloudWatch** <br>&emsp; + Metrics <br>&emsp; + Logs (Log group, Log stream) <br>&emsp; + Alarms <br>&emsp; + Dashboards <br>&emsp; + CloudWatch Agent|06/10/2026|06/10/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
-|4|- Tìm hiểu **AWS CloudTrail** <br>&emsp; + Event history <br>&emsp; + Management events và Data events <br>&emsp; + Trail và lưu log vào S3 <br>&emsp; + Phân biệt CloudTrail và CloudWatch|07/10/2026|07/10/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
-|5|- **Thực hành CloudFront:** <br>&emsp; + Tạo S3 bucket chứa website tĩnh <br>&emsp; + Tạo CloudFront distribution với origin là S3 <br>&emsp; + Cấu hình OAC để chặn truy cập trực tiếp vào bucket <br>&emsp; + Kiểm tra cache hit / miss và thực hiện invalidation|08/10/2026|08/10/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
-|6|- **Thực hành kết hợp CloudWatch và CloudTrail:** <br>&emsp; + Tạo CloudWatch alarm theo dõi CPU của EC2 và gửi email qua SNS <br>&emsp; + Tạo dashboard hiển thị các chỉ số chính <br>&emsp; + Xem Event history và tìm thao tác của một IAM user <br>&emsp; + Tạo trail lưu log vào S3 <br>&emsp; + Dọn dẹp tài nguyên để tránh phát sinh chi phí|09/10/2026|09/10/2026|[https://cloudjourney.awsfcaj.com/](https://cloudjourney.awsfcaj.com/)|
+|2|- Tìm hiểu **Amazon CloudFront** <br>&emsp; + Distribution và Edge location <br>&emsp; + Origin (S3, Load Balancer, ...) <br>&emsp; + Cache behavior và TTL <br>&emsp; + Invalidation <br>&emsp; + Origin Access Control (OAC) và HTTPS|05/10/2026|05/10/2026|[Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com)|
+|3|- Tìm hiểu **Amazon CloudWatch** <br>&emsp; + Metrics <br>&emsp; + Logs (Log group, Log stream) <br>&emsp; + Alarms <br>&emsp; + Dashboards <br>&emsp; + CloudWatch Agent|06/10/2026|06/10/2026|[Monitoring with Amazon CloudWatch](https://000008.awsfcaj.com)|
+|4|- Tìm hiểu **AWS CloudTrail** <br>&emsp; + Event history <br>&emsp; + Management events và Data events <br>&emsp; + Trail và lưu log vào S3 <br>&emsp; + Phân biệt CloudTrail và CloudWatch <br>- Xem Event history trên Console để biết ai đã làm gì|07/10/2026|07/10/2026|-|
+|5|- **Thực hành CloudFront:** <br>&emsp; + Chuẩn bị S3 bucket chứa website tĩnh <br>&emsp; + Tạo CloudFront distribution với origin là S3 <br>&emsp; + Cấu hình OAC để chặn truy cập trực tiếp vào bucket <br>&emsp; + Kiểm tra cache hit / miss và thực hiện invalidation|08/10/2026|08/10/2026|[Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com)|
+|6|- **Thực hành CloudWatch:** <br>&emsp; + Xem metrics của EC2 <br>&emsp; + Tạo CloudWatch alarm theo dõi CPU và gửi email qua SNS <br>&emsp; + Tạo dashboard hiển thị các chỉ số chính <br>&emsp; + Xem log trên CloudWatch Logs <br>&emsp; + Dọn dẹp tài nguyên để tránh phát sinh chi phí|09/10/2026|09/10/2026|[Monitoring with Amazon CloudWatch](https://000008.awsfcaj.com)|
 
 
 ### Kết quả đạt được tuần 4:
@@ -38,7 +38,7 @@ pre: " <b>1.4. </b>  "
 * Phân biệt được CloudWatch (giám sát hiệu năng, log và cảnh báo) với CloudTrail (ghi lại ai đã làm gì trên tài khoản).
 * Đã thực hành thành công:
   * Phân phối website tĩnh từ S3 qua CloudFront, chặn truy cập trực tiếp vào bucket bằng OAC
-  * Tạo alarm CPU cho EC2 và nhận cảnh báo qua email
-  * Tạo dashboard, tra cứu Event history và tạo trail
+  * Tạo alarm CPU cho EC2, nhận cảnh báo qua email và tạo dashboard
+  * Xem Event history của CloudTrail trên Console
 * Có thói quen dọn dẹp tài nguyên sau khi thực hành để kiểm soát chi phí.
-
+* ...

@@ -16,18 +16,18 @@ Trong thời gian đó, mình bắt đầu từ những kiến thức nền tả
 
 **Tuần 3:** [Tìm hiểu và thực hành Amazon RDS, Amazon DynamoDB và Amazon Route 53](1.3-week3/)
 
-**Tuần 4:** [Tìm hiểu và thực hành Amazon CloudFront, Amazon CloudWatch và AWS CloudTrail](1.4-week4/)
+**Tuần 4:** [Tìm hiểu Amazon CloudFront, Amazon CloudWatch, AWS CloudTrail và thực hành CloudFront, CloudWatch](1.4-week4/)
 
-**Tuần 5:** [Ôn tập các dịch vụ tuần 1 đến tuần 4 và dựng một kiến trúc nhỏ trên AWS](1.5-week5/)
+**Tuần 5:** [Ôn tập các dịch vụ tuần 1 đến tuần 4 và dựng một ứng dụng web có tính sẵn sàng cao trên AWS](1.5-week5/)
 
 **Tuần 6:** [Tìm hiểu và thực hành AWS Lambda và Amazon API Gateway](1.6-week6/)
 
-**Tuần 7:** [Tìm hiểu và thực hành Amazon SNS, Amazon SQS và Amazon EventBridge](1.7-week7/)
+**Tuần 7:** [Tìm hiểu Amazon SNS, Amazon SQS, Amazon EventBridge và thực hành SNS, SQS, kiến trúc hướng sự kiện](1.7-week7/)
 
 **Tuần 8:** [Ôn tập tuần 6 và tuần 7, dựng kiến trúc hướng sự kiện (event-driven)](1.8-week8/)
 
 **Tuần 9:** [Tìm hiểu và thực hành ELB, EC2 Auto Scaling, AWS KMS và AWS Secrets Manager](1.9-week9/)
 
-**Tuần 10:** [Tìm hiểu và thực hành Amazon Bedrock, Amazon SES và AWS WAF](1.10-week10/)
+**Tuần 10:** [Tìm hiểu Amazon Bedrock, Amazon SES và tìm hiểu, thực hành AWS WAF](1.10-week10/)
 
 **Tuần 11:** [Ôn tập tuần 9 và tuần 10, dựng kiến trúc gồm ALB, Auto Scaling group và WAF](1.11-week11/)
