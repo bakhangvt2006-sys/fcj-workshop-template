@@ -49,3 +49,14 @@ During my internship, I participated in two events. Each one was a memorable exp
 &emsp;**Location:** 26th Floor Bitexco Financial Tower, 2 Hai Trieu Street, Saigon, Ho Chi Minh City 700000, Vietnam  
 
 &emsp;**Role:** Attendee  
+
+
+
+### [Event 5](4.5-Event5/)  
+&emsp;**Event Name:** First Cloud AI Journey: Weekly Meet Up 14/11  
+
+&emsp;**Date & Time:** November 14, 2026  
+
+&emsp;**Location:** 26th Floor Bitexco Financial Tower, 2 Hai Trieu Street, Saigon, Ho Chi Minh City 700000, Vietnam  
+
+&emsp;**Role:** Attendee
