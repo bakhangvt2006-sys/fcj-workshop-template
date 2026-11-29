@@ -47,7 +47,7 @@ pre: " <b>1.1. </b>  "
   * VPC, CIDR block và Subnet (public / private)
   * Route table, Internet Gateway, NAT Gateway
   * Security Group và Network ACL
-  * ...
+  
 * Hiểu cách các thành phần trong VPC kết hợp với nhau để xây dựng mạng cho tài nguyên AWS.
 
 

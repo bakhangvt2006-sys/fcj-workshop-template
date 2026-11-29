@@ -32,7 +32,7 @@ pre: " <b>1.9. </b>  "
   * Launch template và Auto Scaling group
   * Scaling policy và cách kết hợp với ELB
 * Hiểu được các khái niệm cơ bản của AWS KMS và Secrets Manager:
-  * KMS key và việc mã hóa dữ liệu trên các dịch vụ AWS
+  * KMS key và việc mã hóa dữ liệu trên các dịch vụ AWS 
   * Lưu trữ và truy xuất secret an toàn thay vì ghi trực tiếp trong code
 * Đã thực hành thành công:
   * Dựng ALB phân phối request đến các EC2 do Auto Scaling group quản lý

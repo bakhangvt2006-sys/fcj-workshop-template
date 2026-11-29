@@ -45,6 +45,6 @@ pre: " <b>1.1. </b>  "
   * VPC, CIDR block, and Subnets (public / private)
   * Route table, Internet Gateway, NAT Gateway
   * Security Group and Network ACL
-  * ...
+  
 * Understood how VPC components work together to build the network for AWS resources.
 
